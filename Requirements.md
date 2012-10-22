@@ -10,7 +10,7 @@ Application must conform with following requirements:
   * which experiments is he involved in
 
 Known additional features:
-* application will provide possibility to book EEG Laboratory at the University of West Bohemia for users from the university
+* application will provide possibility to book EEG Laboratory at the University of West Bohemia for users from the university (based on existing application EEG Lab Reservation - https://github.com/petrmiko/EEG-Lab-Reservation)
 
 Uncertain points (possible feature requests):
 * user registration right away from application
